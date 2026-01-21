@@ -1,0 +1,53 @@
+================================================================================
+📋 RAPPORT D'EXPLORATION DU DATASET FUSIONNÉ
+================================================================================
+
+📅 Généré le : 2026-01-21 11:37:14
+📁 Fichier source : data/final\merged_dataset.csv
+📏 Dimensions : 2,155 lignes × 38 colonnes
+💾 Taille mémoire : 3.14 MB
+
+📊 QUALITÉ :
+• Score : 4/7 (57%)
+• Valeurs nulles : 2.60%
+• Doublons : 0
+
+📋 COLONNES DISPONIBLES :
+  1. orderid                        : int64 | 0 nulls | 830 uniques
+  2. productid                      : int64 | 0 nulls | 77 uniques
+  3. unitprice_x                    : float64 | 0 nulls | 116 uniques
+  4. quantity                       : int64 | 0 nulls | 55 uniques
+  5. discount                       : float64 | 0 nulls | 11 uniques
+  6. customerid                     : object | 0 nulls | 89 uniques
+  7. employeeid                     : int64 | 0 nulls | 9 uniques
+  8. orderdate                      : object | 0 nulls | 480 uniques
+  9. requireddate                   : object | 0 nulls | 454 uniques
+ 10. shippeddate                    : object | 73 nulls | 387 uniques
+ 11. shipvia                        : int64 | 0 nulls | 3 uniques
+ 12. freight                        : float64 | 0 nulls | 791 uniques
+ 13. shipname                       : object | 0 nulls | 90 uniques
+ 14. shipaddress                    : object | 0 nulls | 89 uniques
+ 15. shipcity                       : object | 0 nulls | 70 uniques
+ 16. shipregion                     : object | 1,299 nulls | 19 uniques
+ 17. shippostalcode                 : object | 55 nulls | 84 uniques
+ 18. shipcountry                    : object | 0 nulls | 21 uniques
+ 19. companyname                    : object | 0 nulls | 89 uniques
+ 20. contactname                    : object | 0 nulls | 89 uniques
+ 21. contacttitle                   : object | 0 nulls | 12 uniques
+ 22. address                        : object | 0 nulls | 89 uniques
+ 23. city                           : object | 0 nulls | 70 uniques
+ 24. region                         : object | 0 nulls | 19 uniques
+ 25. postalcode                     : object | 55 nulls | 84 uniques
+ 26. country                        : object | 0 nulls | 21 uniques
+ 27. phone                          : object | 0 nulls | 89 uniques
+ 28. fax                            : object | 649 nulls | 67 uniques
+ 29. region_geo                     : object | 0 nulls | 3 uniques
+ 30. productname                    : object | 0 nulls | 77 uniques
+ 31. supplierid                     : int64 | 0 nulls | 29 uniques
+ 32. categoryid                     : int64 | 0 nulls | 8 uniques
+ 33. quantityperunit                : object | 0 nulls | 70 uniques
+ 34. unitprice_y                    : float64 | 0 nulls | 62 uniques
+ 35. unitsinstock                   : int64 | 0 nulls | 51 uniques
+ 36. unitsonorder                   : int64 | 0 nulls | 10 uniques
+ 37. reorderlevel                   : int64 | 0 nulls | 7 uniques
+ 38. discontinued                   : int64 | 0 nulls | 2 uniques

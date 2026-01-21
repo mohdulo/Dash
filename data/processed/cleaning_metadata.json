@@ -1,0 +1,54 @@
+{
+  "customers": {
+    "original_rows": 91,
+    "original_columns": 11,
+    "original_memory_mb": 0.056385040283203125,
+    "original_null_count": "83",
+    "original_duplicates": "0",
+    "cleaned_rows": 91,
+    "cleaned_columns": 12,
+    "cleaned_memory_mb": 0.06354522705078125,
+    "cleaned_null_count": "23",
+    "cleaned_duplicates": "0",
+    "cleaning_date": "2026-01-21T10:57:56.299797"
+  },
+  "orders": {
+    "original_rows": 830,
+    "original_columns": 14,
+    "original_memory_mb": 0.5152082443237305,
+    "original_null_count": "547",
+    "original_duplicates": "0",
+    "cleaned_rows": 830,
+    "cleaned_columns": 14,
+    "cleaned_memory_mb": 0.37193965911865234,
+    "cleaned_null_count": "547",
+    "cleaned_duplicates": "0",
+    "cleaning_date": "2026-01-21T10:57:56.311005"
+  },
+  "order_details": {
+    "original_rows": 2155,
+    "original_columns": 5,
+    "original_memory_mb": 0.08233261108398438,
+    "original_null_count": "0",
+    "original_duplicates": "0",
+    "cleaned_rows": 2155,
+    "cleaned_columns": 5,
+    "cleaned_memory_mb": 0.08233261108398438,
+    "cleaned_null_count": "0",
+    "cleaned_duplicates": "0",
+    "cleaning_date": "2026-01-21T10:57:56.312016"
+  },
+  "products": {
+    "original_rows": 77,
+    "original_columns": 10,
+    "original_memory_mb": 0.014546394348144531,
+    "original_null_count": "0",
+    "original_duplicates": "0",
+    "cleaned_rows": 77,
+    "cleaned_columns": 10,
+    "cleaned_memory_mb": 0.014546394348144531,
+    "cleaned_null_count": "0",
+    "cleaned_duplicates": "0",
+    "cleaning_date": "2026-01-21T10:57:56.315024"
+  }
+}
